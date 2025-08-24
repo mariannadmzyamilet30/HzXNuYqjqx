@@ -1,0 +1,14 @@
+```python
+import random
+
+list_words = ["apple", "banana", "cherry", "date", "elderberry"]
+random_word = random.choice(list_words)
+
+for i in range(len(random_word)):
+    print(random_word[i])
+
+if len(random_word) > 5:
+    print("This word has more than 5 letters.")
+else:
+    print("This word has 5 or fewer letters.")
+```
